@@ -1,0 +1,11 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Quantum Ultimate runtime files (local state & secrets — never commit)
+quantum_journal.db
+quantum_journal.db-*
+quantum_config.json
+*.log
